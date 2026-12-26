@@ -38,9 +38,15 @@ that each block ends at its own pins.
 | Q402, Q403, Q405, Q407, Q432, Q433, Q435, Q437 | KiCad's SOT-23 pads | onsemi's recommended SOT-23 pads | Leaves 1 mm for a track under the part |
 | R603, R604 | 30 k in 0805 | 30 k in 1206 | Tracks pass under them |
 | C602, C603 | KiCad's 1206 footprint | The same pads without the white outline | Leaves room for the TIP and RING names |
+| Q101 to Q103 | KiCad's SOT-563 | The same pads with the pin 1 mark beside the pad | They sit at the board edge |
 | J101, J601 | Straight headers | Right-angle headers | The board stands up |
 
 Both faces carry surface-mount parts, so assembly costs more than for the single-sided board.
+
+## Protection against wrong voltages
+
+The same as on the single-sided board: see [its README](../single-sided/README.md#protection-against-wrong-voltages) for what each
+pin survives and what the bus has to allow for. On this board the parts are on the wall face, in the strip below the pin row.
 
 ## Ordering from JLCPCB
 
@@ -51,7 +57,7 @@ Fabrication Toolkit can write the parts list and position file.
 `jlcpcb/` holds a ready set of files made from this version of the board: the zip for the board, `bom.csv` and
 `positions.csv`. Always upload all three together. After any change to the board, make all three again.
 
-- 52 different parts to place: 22 basic, 9 preferred extended, 21 extended. Of the 182 pieces, 151 are basic or preferred.
+- 58 different parts to place: 25 basic, 10 preferred extended, 23 extended. Of the 206 pieces, 171 are basic or preferred.
 - C404 and C434 are left empty on purpose, and J101 and J601 are ordinary 2.54 mm headers to solder by hand. All four are
   left out of the parts list and position file.
 - Parts on both faces need JLCPCB's Standard assembly, which charges a loading fee for every part type, basic or not.
@@ -60,9 +66,10 @@ Fabrication Toolkit can write the parts list and position file.
 - L301 is the part most likely to run out: JLCPCB had 92 on 2026-12-25.
 - Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U401, U501, U502, D601 and K601 are stored on
   the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Checked in JLCPCB's
-  placement preview on 2026-12-25: all 52 part types matched, and every part with a direction faced the right way. Later that
-  day a few parts on the inside face moved to make room for the label and the pin names. None of the parts with a direction
-  turned. Look again after any change.
+  placement preview on 2026-12-25, before the protection parts were added. The other parts with a direction kept it. The new
+  files in `jlcpcb/` have not been in the preview yet, so look there before ordering, at U103 and Q101 to Q103 above all.
+- The rotations of U103 and Q101 to Q103 in `positions.csv` were set by laying JLCPCB's own footprints over the board. They have no
+  stored correction, so if you make the files again with the plugin, compare those four lines with the ones here.
 - JLCPCB has no picture for U401 and U502 (TLV9062IDGKR) and draws a small checkerboard instead. That is not an error. Their
   direction was checked with a stand-in part (OPA2333AIDGKR, same package).
 - Keep one footprint for each part number. JLCPCB skips a part number that is on two lines of the parts list.
@@ -73,7 +80,8 @@ Fabrication Toolkit can write the parts list and position file.
 `panel/` holds the same board three times in an 80 x 93 mm frame, for a larger order. It has its own rails, tooling holes and
 alignment marks, and each board is held by two break-off tabs on each short edge.
 
-JLCPCB's quotes on 2026-12-25, boards, parts and assembly, before shipping, tax and coupons:
+JLCPCB's quotes on 2026-12-25, boards, parts and assembly, before shipping, tax and coupons. They are from before the
+protection parts were added, which should cost roughly $2 to $3 more per module plus loading fees for six more part types:
 
 | Assembled modules | Single boards | Panels of three |
 |---|---|---|
@@ -126,8 +134,10 @@ copper clear below them.
 
 Nothing has been built and there is no firmware.
 
+- The protection parts (U103, Q101 to Q103 and the resistors around them) were added on 2026-12-26, after the last look at
+  JLCPCB's placement preview.
 - KiCad's checks: 0 electrical errors, 0 design-rule errors, 0 unconnected pins, and the board matches the schematic.
 - The high-voltage spacing was also measured from the filled copper with a separate script: 0.6 mm outside, 0.3 mm inside.
-- The copper between the 5V pin and the converter is about 3 milliohm, and the ground return is about the same.
+- The copper between the 5V pin and the converter is about 4 milliohm, plus about 28 in U103.
 - Heat inside the closed case and electrical noise were not simulated.
 - The bench checks listed in `../single-sided/README.md` (R304, C305, C306, R312, C314, C404, C434, amplifier trim) apply here too.
