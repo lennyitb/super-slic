@@ -6,9 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "Overview")
-		(date "2026-12-24")
+		(date "2026-12-25")
 		(rev "A (draft)")
-		(company "One-line phone module")
+		(company "Super SLIC, double-sided")
 		(comment 1 "Double-click a block to open its sheet")
 	)
 	(lib_symbols)
@@ -334,7 +334,7 @@
 		)
 		(uuid "b32bbfef-01e7-52f4-9309-b333d2c8b2f1")
 	)
-	(text "One-line phone module"
+	(text "Super SLIC, double-sided"
 		(exclude_from_sim no)
 		(at 27.94 269.24 0)
 		(effects
@@ -1089,7 +1089,7 @@
 			)
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-double-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916"
 					(page "6")
 				)
@@ -1456,7 +1456,7 @@
 			)
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-double-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916"
 					(page "3")
 				)
@@ -1613,7 +1613,7 @@
 			)
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-double-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916"
 					(page "7")
 				)
@@ -1740,7 +1740,7 @@
 			)
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-double-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916"
 					(page "5")
 				)
@@ -1817,7 +1817,7 @@
 			)
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-double-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916"
 					(page "4")
 				)
@@ -2004,7 +2004,7 @@
 			)
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-double-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916"
 					(page "2")
 				)

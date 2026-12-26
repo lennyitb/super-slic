@@ -8,7 +8,7 @@
 		(title "3. High-voltage supply")
 		(date "2026-12-24")
 		(rev "A (draft)")
-		(company "One-line phone module")
+		(company "Super SLIC, single-sided")
 		(comment 1 "28 V talking, 48 V idle, 95 V ringing, 118 V lamp")
 	)
 	(lib_symbols
@@ -988,7 +988,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "phone-module:LM5155"
+		(symbol "super-slic:LM5155"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2664,7 +2664,7 @@
 			(uuid "9c36f750-b0e1-54cc-92cd-1477b4f3af99")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R302")
 					(unit 1)
@@ -2778,7 +2778,7 @@
 			(uuid "ee3f7f11-00fa-5911-8e61-d25416bdc25c")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C314")
 					(unit 1)
@@ -2890,7 +2890,7 @@
 			(uuid "dca806aa-a1cf-5121-89b6-f72df5cc48bb")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C309")
 					(unit 1)
@@ -2968,7 +2968,7 @@
 			(uuid "eb45ad83-61b7-53d9-97be-5bc8e6e18fa0")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR062")
 					(unit 1)
@@ -3045,7 +3045,7 @@
 			(uuid "815afac2-1d66-5b08-b327-11a6d710c43b")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR050")
 					(unit 1)
@@ -3123,7 +3123,7 @@
 			(uuid "d2284ab8-1f5c-550a-9e13-d9433712acbc")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR055")
 					(unit 1)
@@ -3235,7 +3235,7 @@
 			(uuid "d3e9cc56-0529-53ba-9bfe-9ebce84ff920")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "L301")
 					(unit 1)
@@ -3349,7 +3349,7 @@
 			(uuid "d206b7e3-b7cf-5921-baae-a344a3bd9d9c")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C304")
 					(unit 1)
@@ -3461,7 +3461,7 @@
 			(uuid "33f56b94-ac5b-5996-87c0-9cfd549f31fc")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R311")
 					(unit 1)
@@ -3470,7 +3470,7 @@
 		)
 	)
 	(symbol
-		(lib_id "phone-module:LM5155")
+		(lib_id "super-slic:LM5155")
 		(at 88.9 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -3619,7 +3619,7 @@
 			(uuid "6fd2174a-16e7-5199-ab32-a77c7c29629e")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "U301")
 					(unit 1)
@@ -3697,7 +3697,7 @@
 			(uuid "42ef7a46-d8de-58f6-833e-48701e9fa8c2")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR057")
 					(unit 1)
@@ -3775,7 +3775,7 @@
 			(uuid "7b81f93c-de79-53e7-a75e-11beca88300c")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR063")
 					(unit 1)
@@ -3892,7 +3892,7 @@
 			(uuid "17a67aef-a50c-537d-ad7e-a5882acceaa2")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "Q301")
 					(unit 1)
@@ -3970,7 +3970,7 @@
 			(uuid "d9f0dd79-5982-52fa-b2e6-675e47f90224")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR061")
 					(unit 1)
@@ -4048,7 +4048,7 @@
 			(uuid "765c2867-616f-5a01-871f-9bc973478820")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR054")
 					(unit 1)
@@ -4162,7 +4162,7 @@
 			(uuid "ba4948db-2c2f-5f62-b229-78d2f63b8f85")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R308")
 					(unit 1)
@@ -4276,7 +4276,7 @@
 			(uuid "47692b41-a284-5ae1-8d64-42227fe931dd")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C313")
 					(unit 1)
@@ -4390,7 +4390,7 @@
 			(uuid "17444009-093d-5214-a214-b5fff6b90fea")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C306")
 					(unit 1)
@@ -4502,7 +4502,7 @@
 			(uuid "74254f73-f671-5b27-9754-4994a902600a")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R309")
 					(unit 1)
@@ -4580,7 +4580,7 @@
 			(uuid "23a33f7a-3ad8-5a7a-bf35-a8baf710a70d")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR049")
 					(unit 1)
@@ -4694,7 +4694,7 @@
 			(uuid "9163a5f6-7cc0-5cf0-a596-56ea5a9703f9")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C305")
 					(unit 1)
@@ -4808,7 +4808,7 @@
 			(uuid "dcf9501a-2e56-5975-93e5-9f103d0f03f8")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C312")
 					(unit 1)
@@ -4922,7 +4922,7 @@
 			(uuid "4b422722-ceee-535e-8927-b8026c5445fb")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C308")
 					(unit 1)
@@ -5000,7 +5000,7 @@
 			(uuid "6f382345-9f77-5baf-89e2-89e820bf32e8")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR047")
 					(unit 1)
@@ -5112,7 +5112,7 @@
 			(uuid "a4db7ac4-9206-5dcf-b124-cf38c1e7e131")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R310")
 					(unit 1)
@@ -5190,7 +5190,7 @@
 			(uuid "4a5375ad-e976-506e-9db8-54b8df09c229")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR056")
 					(unit 1)
@@ -5304,7 +5304,7 @@
 			(uuid "95934de2-a7d2-5d4b-9710-76aa89e0d1b6")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R305")
 					(unit 1)
@@ -5382,7 +5382,7 @@
 			(uuid "09f4e24c-ccc0-579b-88e3-5bba65802bb0")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR060")
 					(unit 1)
@@ -5496,7 +5496,7 @@
 			(uuid "653283ad-00d9-5a0b-9c38-ad610ff57f71")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R307")
 					(unit 1)
@@ -5608,7 +5608,7 @@
 			(uuid "448803f2-92ed-5fc1-978a-7da1710f1c63")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R306")
 					(unit 1)
@@ -5722,7 +5722,7 @@
 			(uuid "9117f891-3d07-5106-85a5-d442afdf98d3")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C302")
 					(unit 1)
@@ -5800,7 +5800,7 @@
 			(uuid "2720b359-44c1-502b-96f2-860e3c179809")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR053")
 					(unit 1)
@@ -5878,7 +5878,7 @@
 			(uuid "8b961334-51f5-58ff-9d65-da5a3226eea4")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR058")
 					(unit 1)
@@ -5992,7 +5992,7 @@
 			(uuid "502ff5d4-4088-554c-a591-1899ae4e2421")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C303")
 					(unit 1)
@@ -6070,7 +6070,7 @@
 			(uuid "c4ac14f9-3c95-5ee4-936c-4a43b9a689d9")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR901")
 					(unit 1)
@@ -6184,7 +6184,7 @@
 			(uuid "8f855b2a-6a2c-5ded-b348-cec539c34564")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R312")
 					(unit 1)
@@ -6298,7 +6298,7 @@
 			(uuid "957dc83b-7225-5864-83be-ea96d2d79073")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C301")
 					(unit 1)
@@ -6375,7 +6375,7 @@
 			(uuid "14d76ae8-077a-5ea0-baf9-1a8e3dc284dd")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR051")
 					(unit 1)
@@ -6453,7 +6453,7 @@
 			(uuid "3c23ac75-2149-57c4-aa07-e884be558e7c")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR059")
 					(unit 1)
@@ -6567,7 +6567,7 @@
 			(uuid "e335e7f5-1413-50e1-8d5a-e6e6c5feeee7")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C311")
 					(unit 1)
@@ -6679,7 +6679,7 @@
 			(uuid "16aeac02-0202-5be9-8d6f-4c946ba32400")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "D301")
 					(unit 1)
@@ -6793,7 +6793,7 @@
 			(uuid "f1f31f29-0e9c-5938-a1ce-e4debcb47878")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R301")
 					(unit 1)
@@ -6870,7 +6870,7 @@
 			(uuid "7d8ea883-fa94-5453-b9b8-ca21bb9c2ac9")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR045")
 					(unit 1)
@@ -6948,7 +6948,7 @@
 			(uuid "b4322f86-926a-5cb5-b33e-76cdbb069ec4")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR052")
 					(unit 1)
@@ -7026,7 +7026,7 @@
 			(uuid "7ed4cb01-2d44-5cf7-a986-ef7cab3db6c2")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR048")
 					(unit 1)
@@ -7140,7 +7140,7 @@
 			(uuid "f7d08c9f-f3bc-59ab-9fe0-85aa83976396")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R304")
 					(unit 1)
@@ -7218,7 +7218,7 @@
 			(uuid "b52b4e97-5676-532b-8af8-7d40bbeca0c4")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "#PWR046")
 					(unit 1)
@@ -7330,7 +7330,7 @@
 			(uuid "1e29c9d4-2f38-59ae-a056-0ddc1494f8e5")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "D303")
 					(unit 1)
@@ -7442,7 +7442,7 @@
 			(uuid "15d96d00-9252-5345-af23-164d2aebbbd5")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C310")
 					(unit 1)
@@ -7556,7 +7556,7 @@
 			(uuid "6f60f5d3-0dfe-5fc3-b0f8-c89a2ff0a004")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "R303")
 					(unit 1)
@@ -7668,7 +7668,7 @@
 			(uuid "018c618e-6ef7-5b85-a7be-194883e4b6c3")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "D302")
 					(unit 1)
@@ -7782,7 +7782,7 @@
 			(uuid "5ef653eb-969f-5b93-b8ea-1e6e6bd2803f")
 		)
 		(instances
-			(project "phone-module"
+			(project "super-slic-single-sided"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/e4c1f719-941d-5298-9d1a-7f3211172153"
 					(reference "C307")
 					(unit 1)

@@ -1,11 +1,12 @@
-# One-line phone module
+# Super SLIC, single-sided
 
 A general-purpose module that runs one phone line from a shared digital bus: audio, ringing, caller ID and neon message
-lamps. How and why it works is on the [design page](https://claude.ai/artifact/ALH5fXVC8Du8qeYUicxkG1). It is separate
-from the slic-wart boards, which use the Ag1171.
+lamps. How and why it works is on the [design page](https://claude.ai/artifact/ALH5fXVC8Du8qeYUicxkG1).
+All machine-placed parts are on the top, so this is the cheaper version to assemble. `../double-sided` is the same circuit on a
+board half the size.
 
-Open `phone-module.kicad_pro` in KiCad 10. Without KiCad, read `phone-module-schematic.pdf` and
-`phone-module-assembly.pdf`, which shows where every part goes.
+Open `super-slic-single-sided.kicad_pro` in KiCad 10. Without KiCad, read `super-slic-single-sided-schematic.pdf` and
+`super-slic-single-sided-assembly.pdf`, which shows where every part goes.
 
 ## Schematic
 
@@ -30,7 +31,7 @@ The first page is a block diagram. Double-click a block to open its sheet:
 - The 5 V converter is at the bottom left, the controller and codec are above it, the two line amplifiers are the matching
   blocks right of center, and the parts that touch the phone line are at the right. TIP and RING run on the back, along the
   right and top edges, to their pins.
-- `phone-module.kicad_dru` holds the high-voltage rules. Nets that can reach 124 V keep 0.6 mm from everything else on the
+- `super-slic-single-sided.kicad_dru` holds the high-voltage rules. Nets that can reach 124 V keep 0.6 mm from everything else on the
   outer layers and 0.3 mm on the inner layers. IPC-2221B asks for 0.6 mm and 0.2 mm at 101 to 150 V. Keep this file beside
   the board, and refill zones only when it is there.
 - Tracks and vias are at least 0.15 mm wide and 0.5 mm across (0.3 mm holes). U201, U301 and U501 have vias in their

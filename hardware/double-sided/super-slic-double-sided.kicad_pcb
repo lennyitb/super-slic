@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Phone line module, upright")
+		(title "Super SLIC, double-sided")
 		(date "2026-12-25")
 		(rev "A")
 	)
@@ -281,7 +281,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:L_Coilcraft_LPS6235"
+	(footprint "super-slic-double-sided:L_Coilcraft_LPS6235"
 		(layer "F.Cu")
 		(uuid "03684e67-546c-43bd-a0d5-7fff929c3318")
 		(at 115.5 101 180)
@@ -570,7 +570,7 @@
 			(uuid "09d8ddbb-1abf-4e32-b192-737f904ca0a4")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/phone-module-upright.3dshapes/L_Coilcraft_LPS6235.step"
+		(model "${KIPRJMOD}/super-slic-double-sided.3dshapes/L_Coilcraft_LPS6235.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -957,7 +957,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:SOT-23_onsemi_318"
+	(footprint "super-slic-double-sided:SOT-23_onsemi_318"
 		(layer "F.Cu")
 		(uuid "0ca34215-0f69-4c4a-af29-a3c95280176a")
 		(at 144.75 89.7 180)
@@ -4521,7 +4521,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:SOT-23_onsemi_318"
+	(footprint "super-slic-double-sided:SOT-23_onsemi_318"
 		(layer "F.Cu")
 		(uuid "4431f766-d741-430f-8146-deba6734fdb1")
 		(at 122.4 93.4)
@@ -5121,7 +5121,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:SOT-23_onsemi_318"
+	(footprint "super-slic-double-sided:SOT-23_onsemi_318"
 		(layer "F.Cu")
 		(uuid "4e378595-fe28-4d45-9f30-ef713ec77b49")
 		(at 126.9 89.7 180)
@@ -8516,7 +8516,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:C_1206_3216Metric_NoOutline"
+	(footprint "super-slic-double-sided:C_1206_3216Metric_NoOutline"
 		(layer "F.Cu")
 		(uuid "7fa9dc1c-1489-446a-b1f7-767868540815")
 		(at 163.25 103.7)
@@ -10422,7 +10422,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:SOT-23_onsemi_318"
+	(footprint "super-slic-double-sided:SOT-23_onsemi_318"
 		(layer "F.Cu")
 		(uuid "8ecdcf61-a8d7-4d3a-a25f-fbf880acec2a")
 		(at 144.75 82.5)
@@ -14047,7 +14047,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:SOT-23_onsemi_318"
+	(footprint "super-slic-double-sided:SOT-23_onsemi_318"
 		(layer "F.Cu")
 		(uuid "b23cd871-6c55-4768-a27c-71ad5e2dd6fe")
 		(at 126.9 93.4)
@@ -14458,7 +14458,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:SOT-23_onsemi_318"
+	(footprint "super-slic-double-sided:SOT-23_onsemi_318"
 		(layer "F.Cu")
 		(uuid "b450d765-ebe0-4dd0-911a-0b7f81af159a")
 		(at 126.9 82.5)
@@ -15782,7 +15782,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:C_1206_3216Metric_NoOutline"
+	(footprint "super-slic-double-sided:C_1206_3216Metric_NoOutline"
 		(layer "F.Cu")
 		(uuid "c560e933-e26d-4b76-a59d-d203ae675451")
 		(at 158.3 103.7 180)
@@ -17822,7 +17822,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:SOT-23_onsemi_318"
+	(footprint "super-slic-double-sided:SOT-23_onsemi_318"
 		(layer "F.Cu")
 		(uuid "d4a51e75-a24c-4f3e-8395-9363e544155a")
 		(at 140.25 93.4)
@@ -18793,7 +18793,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:SOT-23_onsemi_318"
+	(footprint "super-slic-double-sided:SOT-23_onsemi_318"
 		(layer "F.Cu")
 		(uuid "e0dd0efc-b8eb-4389-a749-a52b282f1c2b")
 		(at 144.75 93.4)
@@ -28435,7 +28435,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:PinHeader_1x12_P2.54mm_Horizontal_BoardEdge"
+	(footprint "super-slic-double-sided:PinHeader_1x12_P2.54mm_Horizontal_BoardEdge"
 		(layer "B.Cu")
 		(uuid "3e098674-9315-4579-929d-07620f3b6d16")
 		(at 128.46 100.7 -90)
@@ -35796,7 +35796,7 @@
 			)
 		)
 	)
-	(footprint "phone-module-upright:PinHeader_1x02_P2.54mm_Horizontal_BoardEdge"
+	(footprint "super-slic-double-sided:PinHeader_1x02_P2.54mm_Horizontal_BoardEdge"
 		(layer "B.Cu")
 		(uuid "932b73f2-1484-4b65-9670-39dc9366d6ff")
 		(at 161.48 100.7 -90)

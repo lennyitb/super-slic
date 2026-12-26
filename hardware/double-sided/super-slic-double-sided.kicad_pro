@@ -100,8 +100,8 @@
         "item_on_disabled_layer": "error",
         "items_not_allowed": "error",
         "length_out_of_range": "error",
-        "lib_footprint_issues": "ignore",
-        "lib_footprint_mismatch": "ignore",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -504,7 +504,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "phone-module-upright-panel.kicad_pro",
+    "filename": "super-slic-double-sided.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -636,807 +636,271 @@
     "netclass_patterns": [
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D401-A)"
+        "pattern": "Net-(D401-A)"
       },
       {
         "netclass": "HV_AMP_T",
-        "pattern": "P1.Net-(D401-A)"
+        "pattern": "Net-(D401-A)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(Q404-E)"
+        "pattern": "Net-(Q404-E)"
       },
       {
         "netclass": "HV_AMP_T",
-        "pattern": "P1.Net-(Q404-E)"
+        "pattern": "Net-(Q404-E)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D402-K)"
+        "pattern": "Net-(D402-K)"
       },
       {
         "netclass": "HV_AMP_T",
-        "pattern": "P1.Net-(D402-K)"
+        "pattern": "Net-(D402-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(Q406-E)"
+        "pattern": "Net-(Q406-E)"
       },
       {
         "netclass": "HV_AMP_T",
-        "pattern": "P1.Net-(Q406-E)"
+        "pattern": "Net-(Q406-E)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D401-K)"
+        "pattern": "Net-(D401-K)"
       },
       {
         "netclass": "HV_AMP_T",
-        "pattern": "P1.Net-(D401-K)"
+        "pattern": "Net-(D401-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1./6. Phone line/AMP_TIP"
+        "pattern": "/6. Phone line/AMP_TIP"
       },
       {
         "netclass": "HV_AMP_T",
-        "pattern": "P1./6. Phone line/AMP_TIP"
+        "pattern": "/6. Phone line/AMP_TIP"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D431-A)"
+        "pattern": "Net-(D431-A)"
       },
       {
         "netclass": "HV_AMP_R",
-        "pattern": "P1.Net-(D431-A)"
+        "pattern": "Net-(D431-A)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(Q434-E)"
+        "pattern": "Net-(Q434-E)"
       },
       {
         "netclass": "HV_AMP_R",
-        "pattern": "P1.Net-(Q434-E)"
+        "pattern": "Net-(Q434-E)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D432-K)"
+        "pattern": "Net-(D432-K)"
       },
       {
         "netclass": "HV_AMP_R",
-        "pattern": "P1.Net-(D432-K)"
+        "pattern": "Net-(D432-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(Q436-E)"
+        "pattern": "Net-(Q436-E)"
       },
       {
         "netclass": "HV_AMP_R",
-        "pattern": "P1.Net-(Q436-E)"
+        "pattern": "Net-(Q436-E)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D431-K)"
+        "pattern": "Net-(D431-K)"
       },
       {
         "netclass": "HV_AMP_R",
-        "pattern": "P1.Net-(D431-K)"
+        "pattern": "Net-(D431-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1./6. Phone line/AMP_RING"
+        "pattern": "/6. Phone line/AMP_RING"
       },
       {
         "netclass": "HV_AMP_R",
-        "pattern": "P1./6. Phone line/AMP_RING"
+        "pattern": "/6. Phone line/AMP_RING"
       },
       {
         "netclass": "HV",
-        "pattern": "P1./3. High-voltage supply/VHV"
+        "pattern": "/3. High-voltage supply/VHV"
       },
       {
         "netclass": "HV_VHV",
-        "pattern": "P1./3. High-voltage supply/VHV"
+        "pattern": "/3. High-voltage supply/VHV"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(Q403-E)"
+        "pattern": "Net-(Q403-E)"
       },
       {
         "netclass": "HV_VHV",
-        "pattern": "P1.Net-(Q403-E)"
+        "pattern": "Net-(Q403-E)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(Q433-E)"
+        "pattern": "Net-(Q433-E)"
       },
       {
         "netclass": "HV_VHV",
-        "pattern": "P1.Net-(Q433-E)"
+        "pattern": "Net-(Q433-E)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D404-K)"
+        "pattern": "Net-(D404-K)"
       },
       {
         "netclass": "HV_VHV",
-        "pattern": "P1.Net-(D404-K)"
+        "pattern": "Net-(D404-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D434-K)"
+        "pattern": "Net-(D434-K)"
       },
       {
         "netclass": "HV_VHV",
-        "pattern": "P1.Net-(D434-K)"
+        "pattern": "Net-(D434-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D403-K)"
+        "pattern": "Net-(D403-K)"
       },
       {
         "netclass": "HV_VHV",
-        "pattern": "P1.Net-(D403-K)"
+        "pattern": "Net-(D403-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D433-K)"
+        "pattern": "Net-(D433-K)"
       },
       {
         "netclass": "HV_VHV",
-        "pattern": "P1.Net-(D433-K)"
+        "pattern": "Net-(D433-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D303-K)"
+        "pattern": "Net-(D303-K)"
       },
       {
         "netclass": "HV_N3",
-        "pattern": "P1.Net-(D303-K)"
+        "pattern": "Net-(D303-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D302-K)"
+        "pattern": "Net-(D302-K)"
       },
       {
         "netclass": "HV_N2",
-        "pattern": "P1.Net-(D302-K)"
+        "pattern": "Net-(D302-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D301-K)"
+        "pattern": "Net-(D301-K)"
       },
       {
         "netclass": "HV_N1",
-        "pattern": "P1.Net-(D301-K)"
+        "pattern": "Net-(D301-K)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D301-A)"
+        "pattern": "Net-(D301-A)"
       },
       {
         "netclass": "HV_SW",
-        "pattern": "P1.Net-(D301-A)"
+        "pattern": "Net-(D301-A)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(C307-Pad1)"
+        "pattern": "Net-(C307-Pad1)"
       },
       {
         "netclass": "HV_SW",
-        "pattern": "P1.Net-(C307-Pad1)"
+        "pattern": "Net-(C307-Pad1)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1./6. Phone line/TIP"
+        "pattern": "/6. Phone line/TIP"
       },
       {
         "netclass": "HV_TIP",
-        "pattern": "P1./6. Phone line/TIP"
+        "pattern": "/6. Phone line/TIP"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(C510-Pad2)"
+        "pattern": "Net-(C510-Pad2)"
       },
       {
         "netclass": "HV_TIP",
-        "pattern": "P1.Net-(C510-Pad2)"
+        "pattern": "Net-(C510-Pad2)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1./6. Phone line/RING"
+        "pattern": "/6. Phone line/RING"
       },
       {
         "netclass": "HV_RING",
-        "pattern": "P1./6. Phone line/RING"
+        "pattern": "/6. Phone line/RING"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(C511-Pad2)"
+        "pattern": "Net-(C511-Pad2)"
       },
       {
         "netclass": "HV_RING",
-        "pattern": "P1.Net-(C511-Pad2)"
+        "pattern": "Net-(C511-Pad2)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(D601-+)"
+        "pattern": "Net-(D601-+)"
       },
       {
         "netclass": "HV_CLAMP",
-        "pattern": "P1.Net-(D601-+)"
+        "pattern": "Net-(D601-+)"
       },
       {
         "netclass": "HV",
-        "pattern": "P1.Net-(K601-Pad6)"
-      },
-      {
-        "netclass": "HV_TA",
-        "pattern": "P1.Net-(K601-Pad6)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P1.Net-(R603-Pad2)"
+        "pattern": "Net-(K601-Pad6)"
       },
       {
         "netclass": "HV_TA",
-        "pattern": "P1.Net-(R603-Pad2)"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P1.+5V"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P1.+3V3"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P1.+5VA"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P1.+3.3VA"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P1.GND"
+        "pattern": "Net-(K601-Pad6)"
       },
       {
         "netclass": "HV",
-        "pattern": "P2.Net-(D401-A)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P2.Net-(D401-A)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(Q404-E)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P2.Net-(Q404-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D402-K)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P2.Net-(D402-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(Q406-E)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P2.Net-(Q406-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D401-K)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P2.Net-(D401-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2./6. Phone line/AMP_TIP"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P2./6. Phone line/AMP_TIP"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D431-A)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P2.Net-(D431-A)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(Q434-E)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P2.Net-(Q434-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D432-K)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P2.Net-(D432-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(Q436-E)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P2.Net-(Q436-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D431-K)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P2.Net-(D431-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2./6. Phone line/AMP_RING"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P2./6. Phone line/AMP_RING"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2./3. High-voltage supply/VHV"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P2./3. High-voltage supply/VHV"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(Q403-E)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P2.Net-(Q403-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(Q433-E)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P2.Net-(Q433-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D404-K)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P2.Net-(D404-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D434-K)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P2.Net-(D434-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D403-K)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P2.Net-(D403-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D433-K)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P2.Net-(D433-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D303-K)"
-      },
-      {
-        "netclass": "HV_N3",
-        "pattern": "P2.Net-(D303-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D302-K)"
-      },
-      {
-        "netclass": "HV_N2",
-        "pattern": "P2.Net-(D302-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D301-K)"
-      },
-      {
-        "netclass": "HV_N1",
-        "pattern": "P2.Net-(D301-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D301-A)"
-      },
-      {
-        "netclass": "HV_SW",
-        "pattern": "P2.Net-(D301-A)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(C307-Pad1)"
-      },
-      {
-        "netclass": "HV_SW",
-        "pattern": "P2.Net-(C307-Pad1)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2./6. Phone line/TIP"
-      },
-      {
-        "netclass": "HV_TIP",
-        "pattern": "P2./6. Phone line/TIP"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(C510-Pad2)"
-      },
-      {
-        "netclass": "HV_TIP",
-        "pattern": "P2.Net-(C510-Pad2)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2./6. Phone line/RING"
-      },
-      {
-        "netclass": "HV_RING",
-        "pattern": "P2./6. Phone line/RING"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(C511-Pad2)"
-      },
-      {
-        "netclass": "HV_RING",
-        "pattern": "P2.Net-(C511-Pad2)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(D601-+)"
-      },
-      {
-        "netclass": "HV_CLAMP",
-        "pattern": "P2.Net-(D601-+)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(K601-Pad6)"
+        "pattern": "Net-(R603-Pad2)"
       },
       {
         "netclass": "HV_TA",
-        "pattern": "P2.Net-(K601-Pad6)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P2.Net-(R603-Pad2)"
-      },
-      {
-        "netclass": "HV_TA",
-        "pattern": "P2.Net-(R603-Pad2)"
+        "pattern": "Net-(R603-Pad2)"
       },
       {
         "netclass": "Power",
-        "pattern": "P2.+5V"
+        "pattern": "+5V"
       },
       {
         "netclass": "Power",
-        "pattern": "P2.+3V3"
+        "pattern": "+3V3"
       },
       {
         "netclass": "Power",
-        "pattern": "P2.+5VA"
+        "pattern": "+5VA"
       },
       {
         "netclass": "Power",
-        "pattern": "P2.+3.3VA"
+        "pattern": "+3.3VA"
       },
       {
         "netclass": "Power",
-        "pattern": "P2.GND"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D401-A)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P3.Net-(D401-A)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(Q404-E)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P3.Net-(Q404-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D402-K)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P3.Net-(D402-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(Q406-E)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P3.Net-(Q406-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D401-K)"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P3.Net-(D401-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3./6. Phone line/AMP_TIP"
-      },
-      {
-        "netclass": "HV_AMP_T",
-        "pattern": "P3./6. Phone line/AMP_TIP"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D431-A)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P3.Net-(D431-A)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(Q434-E)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P3.Net-(Q434-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D432-K)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P3.Net-(D432-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(Q436-E)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P3.Net-(Q436-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D431-K)"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P3.Net-(D431-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3./6. Phone line/AMP_RING"
-      },
-      {
-        "netclass": "HV_AMP_R",
-        "pattern": "P3./6. Phone line/AMP_RING"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3./3. High-voltage supply/VHV"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P3./3. High-voltage supply/VHV"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(Q403-E)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P3.Net-(Q403-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(Q433-E)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P3.Net-(Q433-E)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D404-K)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P3.Net-(D404-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D434-K)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P3.Net-(D434-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D403-K)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P3.Net-(D403-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D433-K)"
-      },
-      {
-        "netclass": "HV_VHV",
-        "pattern": "P3.Net-(D433-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D303-K)"
-      },
-      {
-        "netclass": "HV_N3",
-        "pattern": "P3.Net-(D303-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D302-K)"
-      },
-      {
-        "netclass": "HV_N2",
-        "pattern": "P3.Net-(D302-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D301-K)"
-      },
-      {
-        "netclass": "HV_N1",
-        "pattern": "P3.Net-(D301-K)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D301-A)"
-      },
-      {
-        "netclass": "HV_SW",
-        "pattern": "P3.Net-(D301-A)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(C307-Pad1)"
-      },
-      {
-        "netclass": "HV_SW",
-        "pattern": "P3.Net-(C307-Pad1)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3./6. Phone line/TIP"
-      },
-      {
-        "netclass": "HV_TIP",
-        "pattern": "P3./6. Phone line/TIP"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(C510-Pad2)"
-      },
-      {
-        "netclass": "HV_TIP",
-        "pattern": "P3.Net-(C510-Pad2)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3./6. Phone line/RING"
-      },
-      {
-        "netclass": "HV_RING",
-        "pattern": "P3./6. Phone line/RING"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(C511-Pad2)"
-      },
-      {
-        "netclass": "HV_RING",
-        "pattern": "P3.Net-(C511-Pad2)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(D601-+)"
-      },
-      {
-        "netclass": "HV_CLAMP",
-        "pattern": "P3.Net-(D601-+)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(K601-Pad6)"
-      },
-      {
-        "netclass": "HV_TA",
-        "pattern": "P3.Net-(K601-Pad6)"
-      },
-      {
-        "netclass": "HV",
-        "pattern": "P3.Net-(R603-Pad2)"
-      },
-      {
-        "netclass": "HV_TA",
-        "pattern": "P3.Net-(R603-Pad2)"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P3.+5V"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P3.+3V3"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P3.+5VA"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P3.+3.3VA"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "P3.GND"
+        "pattern": "GND"
       }
     ]
   },
@@ -1576,8 +1040,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "phone-module-upright.kicad_sch",
-        "name": "phone-module-upright",
+        "filename": "super-slic-double-sided.kicad_sch",
+        "name": "super-slic-double-sided",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],

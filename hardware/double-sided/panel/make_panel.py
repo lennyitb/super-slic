@@ -1,11 +1,11 @@
-"""Build the JLCPCB panel (three upright boards in one frame) and its order files.
+"""Build the JLCPCB panel (three double-sided boards in one frame) and its order files.
 
 Run this with KiCad 10's own Python after any change to the board, once ../jlcpcb/bom.csv and
 ../jlcpcb/positions.csv are up to date:
 
     python3 make_panel.py
 
-It copies the finished copper of ../phone-module-upright.kicad_pcb as it is. Nothing is rerouted and no zone is
+It copies the finished copper of ../super-slic-double-sided.kicad_pcb as it is. Nothing is rerouted and no zone is
 refilled, so fill the zones and save the board first. Do not edit the panel board by hand.
 """
 import csv
@@ -23,8 +23,8 @@ from shapely.geometry import Point, Polygon, box
 from shapely.ops import unary_union
 
 HERE = Path(__file__).resolve().parent
-BOARD = HERE.parent / "phone-module-upright.kicad_pcb"
-PANEL = HERE / "phone-module-upright-panel.kicad_pcb"
+BOARD = HERE.parent / "super-slic-double-sided.kicad_pcb"
+PANEL = HERE / "super-slic-double-sided-panel.kicad_pcb"
 ORDER = HERE / "jlcpcb"
 
 COPIES = 3
@@ -157,7 +157,7 @@ def add_frame_parts(panel):
             pad(frame_part(panel, f"FID{face}{i}", x, y), x, y, 1, layer=layer)
     for layer in (pcbnew.F_SilkS, pcbnew.B_SilkS):
         t = pcbnew.PCB_TEXT(panel)
-        t.SetText(f"Phone line module, upright, rev A: panel of {COPIES}"); t.SetLayer(layer); t.SetMirrored(layer == pcbnew.B_SilkS)
+        t.SetText(f"Super SLIC, double-sided, rev A: panel of {COPIES}"); t.SetLayer(layer); t.SetMirrored(layer == pcbnew.B_SilkS)
         t.SetTextSize(nm(1.5, 1.5)); t.SetTextThickness(pcbnew.FromMM(.2)); t.SetPosition(nm((LEFT + RIGHT) / 2, TOP + RAIL / 2))
         panel.Add(t)
 
@@ -200,7 +200,7 @@ def write_fabrication():
                         "-o", tmp, str(PANEL)], check=True, stdout=subprocess.DEVNULL)
         subprocess.run(["kicad-cli", "pcb", "export", "drill", "--format", "excellon", "--excellon-separate-th",
                         "-o", tmp + "/", str(PANEL)], check=True, stdout=subprocess.DEVNULL)
-        with zipfile.ZipFile(ORDER / "Phone_line_module_upright_panel_A.zip", "w", zipfile.ZIP_DEFLATED) as z:
+        with zipfile.ZipFile(ORDER / "Super_SLIC_double-sided_panel_A.zip", "w", zipfile.ZIP_DEFLATED) as z:
             for f in sorted(Path(tmp).iterdir()):
                 if f.suffix != ".gbrjob":
                     z.write(f, f.name)

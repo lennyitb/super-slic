@@ -30,7 +30,7 @@
 		(options (clearance outline) (anchor rect))
 		(primitives (gr_poly (pts (xy -1.7 -3.3) (xy -0.6 -3.3) (xy 0.6 -2.125) (xy 0.6 2.125) (xy -0.6 3.3) (xy -1.7 3.3) (xy -1.7 2.1) (xy -0.6 0.9) (xy -0.6 -0.9) (xy -1.7 -2.1)) (width 0) (fill yes)))
 		(uuid "7a6f0c00-0000-4000-8000-000000000002"))
-	(model "${KIPRJMOD}/phone-module-upright.3dshapes/L_Coilcraft_LPS6235.step"
+	(model "${KIPRJMOD}/super-slic-double-sided.3dshapes/L_Coilcraft_LPS6235.step"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
