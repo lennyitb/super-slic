@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "super-slic-single-sided")(type "KiCad")(uri "${KIPRJMOD}/super-slic-single-sided.pretty")(options "")(descr "Footprints for the single-sided super-slic"))
+)

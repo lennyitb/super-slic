@@ -1,0 +1,325 @@
+(footprint "Texas_RPW0010A_VQFN-HR-10_2x2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Texas RPW0010A, VQFN-HR, 10 pins, 2x2 mm, land pattern and stencil from drawing 4225183/A in the TPS25947 datasheet (https://www.ti.com/lit/ds/symlink/tps25947.pdf)")
+	(tags "Texas VQFN-HR eFuse TPS25947")
+	(property "Reference" "REF**"
+		(at 0 -2.1 0)
+		(layer "F.SilkS")
+		(uuid "1328f746-fa70-41c8-8816-43e2039845d0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Texas_RPW0010A_VQFN-HR-10_2x2mm"
+		(at 0 2.1 0)
+		(layer "F.Fab")
+		(uuid "92cd8262-4038-436f-ac4f-1e503f8d07d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f714191d-88ab-4d4e-b742-ed61bc84973d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a98b6e0-390d-4c36-bc32-2cb341655ad2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -1.25 -1.02) (xy -1.25 -1.27) (xy -1 -1.27)
+		)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "97d2eaae-abb2-4546-985d-92f3b2a8f2c9")
+	)
+	(fp_line
+		(start -1.45 -1.45)
+		(end 1.45 -1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9767fae4-b2cd-45b5-a40a-c0b21ea013be")
+	)
+	(fp_line
+		(start -1.45 1.45)
+		(end -1.45 -1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f74819bb-2bcd-4ad6-87de-ae9cdbbcf71d")
+	)
+	(fp_line
+		(start 1.45 -1.45)
+		(end 1.45 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "27dda5ed-624f-40f9-ad7e-53ea5c692df1")
+	)
+	(fp_line
+		(start 1.45 1.45)
+		(end -1.45 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "27924d06-a285-4535-94bc-aa442ecf4a14")
+	)
+	(fp_line
+		(start -1 -0.5)
+		(end -0.5 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5d41f560-b062-4610-ba57-c18add03eab1")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "346111e7-20c5-412f-9640-5327544f9a50")
+	)
+	(fp_line
+		(start -0.5 -1)
+		(end 1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "15d64c8d-f6fe-451c-9cf3-6c98fa9d0a9c")
+	)
+	(fp_line
+		(start 1 -1)
+		(end 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d3fba107-5e8c-4fa7-a5eb-92d574c6382e")
+	)
+	(fp_line
+		(start 1 1)
+		(end -1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "64c4e789-ffa7-4abe-acc8-c96f8260b93a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "0f6b0485-0cdd-43ea-a6aa-e7ab4cfcb603")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "" smd roundrect
+		(at -0.25 -0.65)
+		(size 0.28 1.06)
+		(layers "F.Paste")
+		(roundrect_rratio 0.18)
+		(uuid "91afd3c6-04e5-4550-b5bb-3cc1d55f11cf")
+	)
+	(pad "" smd roundrect
+		(at -0.25 0.65)
+		(size 0.28 1.06)
+		(layers "F.Paste")
+		(roundrect_rratio 0.18)
+		(uuid "73797bd3-0a89-4199-9f0d-98118e7f9afc")
+	)
+	(pad "" smd roundrect
+		(at 0.25 -0.65)
+		(size 0.28 1.06)
+		(layers "F.Paste")
+		(roundrect_rratio 0.18)
+		(uuid "8a15525c-a06d-4520-a1fb-d89ece4f0ca8")
+	)
+	(pad "" smd roundrect
+		(at 0.25 0.65)
+		(size 0.28 1.06)
+		(layers "F.Paste")
+		(roundrect_rratio 0.18)
+		(uuid "8f3ad91f-4888-43c0-aae4-8e74918cfbaa")
+	)
+	(pad "1" smd custom
+		(at -0.9 -0.7)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.3 0.15) (xy -0.3 0.15) (xy -0.3 -0.15) (xy 0.05 -0.15) (xy 0.05 -0.5) (xy 0.3 -0.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "69b0bbfd-2c8f-4aab-9ceb-ce048403ba0d")
+	)
+	(pad "2" smd roundrect
+		(at -0.9 -0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "d9467271-bf2e-46c4-9b65-f8f6f8e5db59")
+	)
+	(pad "3" smd roundrect
+		(at -0.9 0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "be180612-2894-4fa0-a819-af86dc125eab")
+	)
+	(pad "4" smd custom
+		(at -0.9 0.7)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.3 -0.15) (xy -0.3 -0.15) (xy -0.3 0.15) (xy 0.05 0.15) (xy 0.05 0.5) (xy 0.3 0.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "5ebc32fd-4ab7-4eb6-a40c-74ac3f322256")
+	)
+	(pad "5" smd roundrect
+		(at -0.25 0)
+		(size 0.3 2.4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.167)
+		(uuid "ffa2df77-92a1-44e2-9034-9c7fb1d44262")
+	)
+	(pad "6" smd roundrect
+		(at 0.25 0)
+		(size 0.3 2.4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.167)
+		(uuid "9d3125ea-2985-46df-a43f-381e9613c0d4")
+	)
+	(pad "7" smd custom
+		(at 0.9 0.7)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.3 -0.15) (xy 0.3 -0.15) (xy 0.3 0.15) (xy -0.05 0.15) (xy -0.05 0.5) (xy -0.3 0.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "09456052-d990-4630-a1a6-edd8a4690632")
+	)
+	(pad "8" smd roundrect
+		(at 0.9 0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "c593e7c5-23b3-42c3-bec6-ec30ce4376c9")
+	)
+	(pad "9" smd roundrect
+		(at 0.9 -0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "c25a3157-d9e7-41a5-bd99-846cdc502682")
+	)
+	(pad "10" smd custom
+		(at 0.9 -0.7)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.3 0.15) (xy 0.3 0.15) (xy 0.3 -0.15) (xy -0.05 -0.15) (xy -0.05 -0.5) (xy -0.3 -0.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "3ceae593-2ef2-48f7-bd3e-53abeff99dbc")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RPU0010A_VQFN-HR-10_2x2mm_P0.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
