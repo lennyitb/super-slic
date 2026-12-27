@@ -24,7 +24,7 @@ that each block ends at its own pins.
 - `super-slic-double-sided.kicad_dru` holds the high-voltage rules: nets that can reach 124 V keep 0.6 mm from everything else
   on the outer layers and 0.3 mm on the inner layers. Keep this file beside the board, and refill zones only when it is
   there.
-- Tracks are at least 0.15 mm wide and 0.14 mm apart, and vias are 0.5 mm with 0.3 mm holes. U201, U301 and U501 have vias in their center
+- Tracks are at least 0.15 mm wide and 0.14 mm apart, and vias are 0.5 mm with 0.3 mm holes. U201 and U301 have vias in their center
   pads: ask the board maker to plug or tent them.
 - The board has reference designators only where there is room. The assembly drawing has all of them.
 
@@ -35,7 +35,7 @@ that each block ends at its own pins.
 | L301 | 10 uH, 4.5 mm tall | Coilcraft LPS6235-103MRC, 3.5 mm tall | It has to clear the case wall |
 | D101, D401 to D404, D431 to D434, D501 to D504 | 1N4148W (SOD-123) | 1N4148WS (SOD-323) | Half the area |
 | U401, U502 | TLV9062IDR (SOIC-8) | TLV9062IDGKR (VSSOP-8) | Half the area |
-| Q402, Q403, Q405, Q407, Q432, Q433, Q435, Q437 | KiCad's SOT-23 pads | onsemi's recommended SOT-23 pads | Leaves 1 mm for a track under the part |
+| Q402, Q403, Q405, Q407, Q432, Q433, Q435, Q437, Q603 to Q605 | KiCad's SOT-23 pads | onsemi's recommended SOT-23 pads | Leaves 1 mm for a track under the part |
 | R603, R604 | 30 k in 0805 | 30 k in 1206 | Tracks pass under them |
 | C602, C603 | KiCad's 1206 footprint | The same pads without the white outline | Leaves room for the TIP and RING names |
 | Q101 to Q103 | KiCad's SOT-563 | The same pads with the pin 1 mark beside the pad | They sit at the board edge |
@@ -48,6 +48,14 @@ Both faces carry surface-mount parts, so assembly costs more than for the single
 The same as on the single-sided board: see [its README](../single-sided/README.md#protection-against-wrong-voltages) for what each
 pin survives and what the bus has to allow for. On this board the parts are on the wall face, in the strip below the pin row.
 
+## Sleep mode
+
+The same circuit as on the single-sided board: see [its README](../single-sided/README.md#sleep-mode) for how it works and what the
+firmware has to do. On this board OFFHOOK, SLEEP_5V and about a dozen other slow signals run partly on the ground layer, because
+the other layers are full. The longest of these tracks is QUIET, at about 38 mm in two pieces. The 2.5 V reference of the
+line amplifiers is one of them, and it passes close to the converter's rectifiers.
+What they do to the sound was not simulated, so listen for hum and controller noise on the first board.
+
 ## Ordering from JLCPCB
 
 The parts were chosen from JLCPCB's basic and "preferred extended" lists wherever one does the job. Every part that is
@@ -57,7 +65,8 @@ Fabrication Toolkit can write the parts list and position file.
 `jlcpcb/` holds a ready set of files made from this version of the board: the zip for the board, `bom.csv` and
 `positions.csv`. Always upload all three together. After any change to the board, make all three again.
 
-- 58 different parts to place: 25 basic, 10 preferred extended, 23 extended. Of the 206 pieces, 171 are basic or preferred.
+- 60 different parts to place: 26 basic, 10 preferred extended, 23 extended, and one whose list was not checked (R633, 470k).
+  Of the 216 pieces, at least 180 are basic or preferred.
 - C404 and C434 are left empty on purpose, and J101 and J601 are ordinary 2.54 mm headers to solder by hand. All four are
   left out of the parts list and position file.
 - Parts on both faces need JLCPCB's Standard assembly, which charges a loading fee for every part type, basic or not.
@@ -66,8 +75,8 @@ Fabrication Toolkit can write the parts list and position file.
 - L301 is the part most likely to run out: JLCPCB had 92 on 2026-12-25.
 - Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U401, U501, U502, D601 and K601 are stored on
   the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Checked in JLCPCB's
-  placement preview on 2026-12-25, before the protection parts were added. The other parts with a direction kept it. The new
-  files in `jlcpcb/` have not been in the preview yet, so look there before ordering, at U103 and Q101 to Q103 above all.
+  placement preview on 2026-12-25, before the protection and sleep parts were added. The other parts with a direction kept it. The new
+  files in `jlcpcb/` have not been in the preview yet, so look there before ordering, at U103, Q101 to Q104 and Q603 to Q605 above all.
 - The rotations of U103 and Q101 to Q103 in `positions.csv` were set by laying JLCPCB's own footprints over the board. They have no
   stored correction, so if you make the files again with the plugin, compare those four lines with the ones here.
 - JLCPCB has no picture for U401 and U502 (TLV9062IDGKR) and draws a small checkerboard instead. That is not an error. Their
@@ -81,7 +90,7 @@ Fabrication Toolkit can write the parts list and position file.
 alignment marks, and each board is held by two break-off tabs on each short edge.
 
 JLCPCB's quotes on 2026-12-25, boards, parts and assembly, before shipping, tax and coupons. They are from before the
-protection parts were added, which should cost roughly $2 to $3 more per module plus loading fees for six more part types:
+protection and sleep parts were added, which should cost roughly $2 to $3 more per module plus loading fees for eight more part types:
 
 | Assembled modules | Single boards | Panels of three |
 |---|---|---|
@@ -100,7 +109,7 @@ To order the panel:
 - Delivery Format: "Panel by Customer", 1 column, 3 rows. Assembly: Standard, both sides. Edge Rails/Fiducials: "Added by
   Customer".
 - File provided as: "Complete File". JLCPCB sets this back to "Single Piece" whenever the board settings change, and then
-  counts every part three times. For five panels, the first line (22u10V) should show 83 pieces.
+  counts every part three times. For five panels, the 22u10V line should show 83 pieces.
 - Break the boards apart before soldering J101 and J601. Their pins reach over the next board.
 - The tabs are on the short edges because parts sit about 0.6 mm from the long ones. Do not change them to V-cuts: snapping
   a V-cut that close can crack the ceramic capacitors.
@@ -136,8 +145,9 @@ Nothing has been built and there is no firmware.
 
 - The protection parts (U103, Q101 to Q103 and the resistors around them) were added on 2026-12-26, after the last look at
   JLCPCB's placement preview.
+- The sleep parts (Q104, Q603 to Q605, R127, R128 and R630 to R633) were added on 2026-12-27.
 - KiCad's checks: 0 electrical errors, 0 design-rule errors, 0 unconnected pins, and the board matches the schematic.
 - The high-voltage spacing was also measured from the filled copper with a separate script: 0.6 mm outside, 0.3 mm inside.
-- The copper between the 5V pin and the converter is about 4 milliohm, plus about 28 in U103.
+- Before the sleep parts were added, the copper between the 5V pin and the converter was about 4 milliohm, plus about 28 in U103.
 - Heat inside the closed case and electrical noise were not simulated.
 - The bench checks listed in `../single-sided/README.md` (R304, C305, C306, R312, C314, C404, C434, amplifier trim) apply here too.
