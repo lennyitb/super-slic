@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 432" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" role="img" aria-label="One module is one phone line">
+<rect width="760" height="432" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker></defs>
+<text x="24" y="28" font-size="15" font-weight="600" fill="#111827">One module is one phone line</text>
+<rect x="168" y="48" width="568" height="364" rx="8" fill="#eef4fa" stroke="#6b7280"/>
+<g fill="none" stroke="#6b7280" stroke-width="1.25"><path d="M291 134V184" marker-start="url(#a)" marker-end="url(#a)"/><path d="M434 92H382" marker-end="url(#a)"/><path d="M380 118H408V198H432" marker-end="url(#a)"/><path d="M380 214H432" marker-end="url(#a)"/><path d="M291 242V294" marker-end="url(#a)"/><path d="M380 324H408V230H432" marker-end="url(#a)"/><path d="M514 242V294" marker-end="url(#a)"/><path d="M594 324H630" marker-end="url(#a)"/><path d="M676 296V104H596" marker-end="url(#a)"/><path d="M676 352V378H186V230H202" marker-end="url(#a)"/></g>
+<path d="M128 206H202M76 234V296" fill="none" stroke="#0067B1" stroke-width="2.5"/>
+<rect x="24" y="178" width="104" height="56" rx="8" fill="#fff" stroke="#0067B1"/><text x="36" y="201" font-size="13" font-weight="600" fill="#111827">Bus</text><text x="36" y="220" font-size="11.5" fill="#4b5563">To the master</text>
+<rect x="24" y="296" width="104" height="56" rx="8" fill="#fff" stroke="#6b7280" stroke-dasharray="5 4"/><text x="36" y="319" font-size="13" font-weight="600" fill="#111827">Modules</text><text x="36" y="338" font-size="11.5" fill="#4b5563">Up to 15 more</text>
+<rect x="204" y="76" width="176" height="56" rx="8" fill="#fff" stroke="#6b7280"/><text x="216" y="99" font-size="13" font-weight="600" fill="#111827">4. Audio chip</text><text x="216" y="118" font-size="11.5" fill="#4b5563">ES8311, digital to analog</text>
+<rect x="204" y="186" width="176" height="56" rx="8" fill="#fff" stroke="#6b7280"/><text x="216" y="209" font-size="13" font-weight="600" fill="#111827">1. Controller</text><text x="216" y="228" font-size="11.5" fill="#4b5563">STM32G431, slots, echo</text>
+<rect x="204" y="296" width="176" height="56" rx="8" fill="#fff" stroke="#6b7280"/><text x="216" y="319" font-size="13" font-weight="600" fill="#111827">2. High-voltage supply</text><text x="216" y="338" font-size="11.5" fill="#4b5563">LM5155, 28 to 118 V</text>
+<rect x="434" y="76" width="160" height="56" rx="8" fill="#fff" stroke="#6b7280"/><text x="446" y="99" font-size="13" font-weight="600" fill="#111827">5. Receive amplifier</text><text x="446" y="118" font-size="11.5" fill="#4b5563">Removes some echo</text>
+<rect x="434" y="186" width="160" height="56" rx="8" fill="#fff" stroke="#6b7280"/><text x="446" y="209" font-size="13" font-weight="600" fill="#111827">3. Line amplifiers</text><text x="446" y="228" font-size="11.5" fill="#4b5563">One per phone wire</text>
+<rect x="434" y="296" width="160" height="56" rx="8" fill="#fff" stroke="#6b7280"/><text x="446" y="319" font-size="13" font-weight="600" fill="#111827">7. Lamp safety gate</text><text x="446" y="338" font-size="11.5" fill="#4b5563">60 kΩ at lamp voltage</text>
+<rect x="632" y="296" width="88" height="56" rx="8" fill="#fff" stroke="#6b7280"/><text x="676.0" y="319" font-size="13" font-weight="600" text-anchor="middle" fill="#111827">8. Line</text><text x="676.0" y="338" font-size="11.5" text-anchor="middle" fill="#4b5563">TIP, RING</text>
+<text x="432" y="398" font-size="11.5" text-anchor="middle" fill="#4b5563">6. Line voltage and current readings</text>
+</svg>
