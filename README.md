@@ -3,23 +3,40 @@
 # Super SLIC
 
 The Super SLIC is a small module that connects one ordinary analog telephone to a microcontroller. The phone's two wires go
-on one side and a few digital pins on the other. The module does the job of the phone company's end of the line:
+on one side and a few digital pins on the other.
+
+## Features
+
+- **Extremely high-quality audio.** 48 kHz, 16-bit sound in both directions, covering 20 Hz to 20 kHz. An ordinary phone call
+  carries about 300 to 3,400 Hz. [Simulated noise and distortion](docs/how-it-works.md#simulated-performance) are well below
+  the figures for a typical SLIC module.
+- **Digital bus input.** Sound and commands go straight to and from a microcontroller, with no analog wiring. Up to 16 modules
+  [share one set of wires](docs/how-it-works.md#sound-bus), each with its own phone.
+- **Sleep mode with off-hook detection.** A sleeping module draws roughly 0.7 mA and
+  [wakes when someone lifts the phone](hardware/single-sided/README.md#sleep-mode), or on a command.
+- **Overvoltage protection.** The 5 V pin and the bus pins are designed to survive
+  [wrong voltages up to about 20 V](hardware/single-sided/README.md#protection-against-wrong-voltages), with some limits.
+
+> [!IMPORTANT]
+> This is a design, not a tested product. **Nothing has been built yet, and there is no firmware.** The features and figures
+> here are what the hardware is designed to do, based on simulations and datasheets.
+
+**[Schematic (PDF)](hardware/single-sided/super-slic-single-sided-schematic.pdf)** ·
+**[How it works](docs/how-it-works.md)**
+
+## What it does
+
+The module does the job of the phone company's end of the line:
 
 - powers the phone and notices when someone lifts the handset
 - rings it
-- carries sound in both directions as 48 kHz digital audio, and removes the echo
+- carries sound in both directions, and removes the echo
 - sends caller ID
 - lights message lamps, including the neon ones on older phones
 
-It runs from 5 V and makes its own high voltage for the line, 28 to 118 V. Up to 16 modules can share one set of bus wires,
-each with its own phone. A SLIC (subscriber line interface circuit) is the part that does this job in a phone system. Unlike
-an analog SLIC module such as the Silvertel Ag1171, this one has the audio converter and its own controller on board.
-
-> [!IMPORTANT]
-> This is a design, not a tested product. **Nothing has been built yet, and there is no firmware.** The list above is what the
-> hardware is designed to do. The analog parts have been simulated.
-
-[How it works](docs/how-it-works.md) explains the pins, the ways to connect it and each part of the circuit.
+It runs from 5 V and makes its own high voltage for the line, 28 to 118 V. A SLIC (subscriber line interface circuit) is the
+part that does this job in a phone system. Unlike an analog SLIC module such as the Silvertel Ag1171, this one has the audio
+converter and its own controller on board.
 
 ## Pins
 
@@ -49,14 +66,8 @@ There are two boards with the same circuit and the same 14 pins in the same orde
 | Size | 66 x 49 mm | 66 x 25 mm |
 | Pins | straight headers: lies flat | right-angle headers: stands on its long edge |
 | JLCPCB assembly | Economic | Standard, which costs more |
+| Schematic | [PDF](hardware/single-sided/super-slic-single-sided-schematic.pdf) | [PDF](hardware/double-sided/super-slic-double-sided-schematic.pdf) |
 | Panel | none | [panel of three](hardware/double-sided/panel) |
-
-Both have the same extras:
-
-- **[Protection](hardware/single-sided/README.md#protection-against-wrong-voltages):** the 5 V pin and the bus pins are designed
-  to survive wrong voltages up to about 20 V, with some limits.
-- **[Sleep mode](hardware/single-sided/README.md#sleep-mode):** the firmware can put a module to sleep at roughly 0.7 mA. It
-  wakes on a command or when someone lifts the phone.
 
 ## Files
 
