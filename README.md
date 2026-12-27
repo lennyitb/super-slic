@@ -1,4 +1,4 @@
-<img src="docs/images/banner.svg" alt="Super SLIC. One phone line. One digital bus." width="100%">
+<img src="docs/images/banner.svg" alt="Super SLIC" width="100%">
 
 # Super SLIC
 
