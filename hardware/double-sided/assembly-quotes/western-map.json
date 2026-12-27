@@ -19,10 +19,6 @@
 "Diodes Incorporated",
 "1N4148WS-7-F"
 ],
-"SMAJ5.0A": [
-"Littelfuse",
-"SMAJ5.0A"
-],
 "ES1D": [
 "onsemi",
 "ES1D"
@@ -122,5 +118,25 @@
 "0805W8F2204T5E": [
 "Yageo",
 "RC0805FR-072M2L"
+],
+"SMAJ18CA": [
+"Littelfuse",
+"SMAJ18CA"
+],
+"0402WGF1501TCE": [
+"Yageo",
+"RC0402FR-071K5L"
+],
+"0402WGF2200TCE": [
+"Yageo",
+"RC0402FR-07220RL"
+],
+"0402WGF1203TCE": [
+"Yageo",
+"RC0402FR-07120KL"
+],
+"0402CG101J500NT": [
+"Murata Electronics",
+"GRM1555C1H101JA01D"
 ]
 }

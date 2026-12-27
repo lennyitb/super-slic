@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "2. Controller")
-		(date "2026-12-25")
+		(date "2026-12-26")
 		(rev "A (draft)")
 		(company "Super SLIC, double-sided")
 		(comment 1 "STM32G431: bus, echo removal, line control")
@@ -2396,7 +2396,7 @@
 		)
 		(uuid "9aea803c-23c9-5536-b8c4-c9ff8586b460")
 	)
-	(text "PB12 to PB15"
+	(text "PB11, 12, 14, 15"
 		(exclude_from_sim no)
 		(at 217.17 199.898 0)
 		(effects
@@ -2407,7 +2407,7 @@
 		)
 		(uuid "a268f0fa-a375-5bfc-bc24-71e841d53d4d")
 	)
-	(text "slot number"
+	(text "slot number, read as voltages (3.3 V outside is 0.63 V here)"
 		(exclude_from_sim no)
 		(at 251.46 199.898 0)
 		(effects
@@ -2608,7 +2608,7 @@
 		(uuid "e1172b53-e826-5590-8616-2f32156211ce")
 	)
 	(no_connect
-		(at 121.92 149.86)
+		(at 121.92 154.94)
 		(uuid "e534e886-4760-55d7-8d2e-4e36902ec892")
 	)
 	(wire
@@ -2993,7 +2993,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 154.94) (xy 111.76 154.94)
+			(xy 121.92 149.86) (xy 111.76 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3498,7 +3498,7 @@
 	)
 	(hierarchical_label "A3"
 		(shape input)
-		(at 111.76 152.4 180)
+		(at 111.76 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3597,7 +3597,7 @@
 	)
 	(hierarchical_label "A2"
 		(shape input)
-		(at 111.76 154.94 180)
+		(at 111.76 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)

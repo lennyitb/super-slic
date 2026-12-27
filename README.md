@@ -6,6 +6,9 @@ lamps. It does the job of a SLIC module such as the Silvertel Ag1171, and it mak
 
 **Nothing has been built yet, and there is no firmware.**
 
+The 5 V pin and the bus pins are protected against wrong voltages up to about 20 V, with some limits:
+see [Protection](hardware/single-sided/README.md#protection-against-wrong-voltages).
+
 There are two boards with the same circuit and the same 14 pins in the same order:
 
 | | [Single-sided](hardware/single-sided) | [Double-sided](hardware/double-sided) |
