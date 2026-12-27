@@ -64,8 +64,9 @@ Each board's folder is a complete KiCad 10 project with its own README, schemati
 `jlcpcb/`. Keep each `.kicad_dru` file beside its board under the same name: it holds the high-voltage spacing rules.
 `hardware/double-sided/assembly-quotes/` has a parts list and position file for makers other than JLCPCB.
 
-## History
+`hardware/line-module/` is a separate design for the other end of the line: a [phone-line module](hardware/line-module) that
+gives a display power and data. It is a schematic only.
 
-The module started inside [slic-wart](https://github.com/lennyitb/slic-wart), where the two boards were called `phone-module`
+The super-slic started inside [slic-wart](https://github.com/lennyitb/slic-wart), where the two boards were called `phone-module`
 (single-sided) and `phone-module-upright` (double-sided). Their history came along. slic-wart's rev B uses the same circuit,
 spread over its own three boards.
