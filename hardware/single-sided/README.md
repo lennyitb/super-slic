@@ -1,7 +1,7 @@
 # Super SLIC, single-sided
 
 A general-purpose module that runs one phone line from a shared digital bus: audio, ringing, caller ID and neon message
-lamps. How and why it works is on the [design page](https://claude.ai/artifact/ALH5fXVC8Du8qeYUicxkG1).
+lamps. How and why it works is on the [design page](../../docs/how-it-works.md).
 All machine-placed parts are on the top, so this is the cheaper version to assemble. `../double-sided` is the same circuit on a
 board half the size.
 

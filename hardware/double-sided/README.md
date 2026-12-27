@@ -3,7 +3,7 @@
 The same circuit as `../single-sided`, on a 66 x 25 mm board with parts on both faces. It stands on its long edge. The first
 place it was laid out to fit is the Polycase PM2414 case of [slic-wart](https://github.com/lennyitb/slic-wart), so "case wall"
 and "inside" below mean that case. How and why the circuit works is on the
-[design page](https://claude.ai/artifact/ALH5fXVC8Du8qeYUicxkG1).
+[design page](../../docs/how-it-works.md).
 
 Open `super-slic-double-sided.kicad_pro` in KiCad 10. Without KiCad, read `super-slic-double-sided-schematic.pdf` and
 `super-slic-double-sided-assembly.pdf`, which has one page for each face.
