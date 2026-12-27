@@ -1,0 +1,782 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "593a29d0-76d7-5055-945c-e805da7edac4")
+	(paper "A3")
+	(title_block
+		(title "1. Overview")
+		(date "2026-12-27")
+		(rev "A (draft)")
+		(company "Phone-line module (reference design)")
+		(comment 1 "Double-click a block to open its sheet")
+	)
+	(lib_symbols)
+	(sheet
+		(at 25.4 50.8)
+		(size 66.04 88.9)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 235 243 252 1)
+		)
+		(uuid "65dea445-9364-5475-9146-34af8f4d381e")
+		(property "Sheetname" "2. Line, phone and filter"
+			(at 25.4 49.53 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "jacks.kicad_sch"
+			(at 25.4 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "TIP_IN" passive
+			(at 91.44 63.5 0)
+			(uuid "41afe37d-1581-57cf-84ca-61c22b9789b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RING_IN" passive
+			(at 91.44 76.2 0)
+			(uuid "e221856a-f8c3-547a-a89a-fbd173b0518c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RS" passive
+			(at 91.44 88.9 0)
+			(uuid "da86d872-1b86-5167-b06c-93cfc7b0884c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "line-module"
+				(path "/593a29d0-76d7-5055-945c-e805da7edac4"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 142.24 50.8)
+		(size 71.12 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 253 243 232 1)
+		)
+		(uuid "82cd8b9c-443a-5645-9f48-e333a69b94c5")
+		(property "Sheetname" "3. Power from the line"
+			(at 142.24 49.53 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 142.24 107.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "TIP_IN" passive
+			(at 142.24 63.5 180)
+			(uuid "9ebb1d03-0d3c-56fc-bdba-94dd424f0b5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RING_IN" passive
+			(at 142.24 76.2 180)
+			(uuid "2cbc7ac4-3fbe-5cd8-9bf9-f1cac8f38dd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RS" passive
+			(at 142.24 88.9 180)
+			(uuid "3064ff17-c307-5b98-98ff-d4d1145a26bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VLP" passive
+			(at 213.36 63.5 0)
+			(uuid "e402cac5-3049-5906-adf8-37344735f169")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LINE_SNS" passive
+			(at 213.36 76.2 0)
+			(uuid "280fa82d-a357-57fb-bd86-9f94c0dda703")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VSYS_SNS" passive
+			(at 213.36 86.36 0)
+			(uuid "f23a8124-1685-5a9f-a180-fbbe138cd6ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "line-module"
+				(path "/593a29d0-76d7-5055-945c-e805da7edac4"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 142.24 142.24)
+		(size 71.12 88.9)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 242 236 250 1)
+		)
+		(uuid "82a3723c-e1e8-5b94-bfe4-bb7a9e2d1511")
+		(property "Sheetname" "4. Data and wake switch"
+			(at 142.24 140.97 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "data.kicad_sch"
+			(at 142.24 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "TIP_IN" passive
+			(at 142.24 157.48 180)
+			(uuid "17ee763f-ed76-5154-8e74-025fb38323a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RING_IN" passive
+			(at 142.24 170.18 180)
+			(uuid "18fea8eb-76f4-5da5-9099-bacb336bce61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VLP" passive
+			(at 213.36 154.94 0)
+			(uuid "f0f46d22-9242-5ff3-b4e9-2eeffc4e5444")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX" passive
+			(at 213.36 165.1 0)
+			(uuid "76cd990b-36c6-5807-bf1b-77b584548c1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TX" passive
+			(at 213.36 175.26 0)
+			(uuid "68d85ac2-1a72-51be-8448-4d3dcf546a02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WAKE_SNS" passive
+			(at 213.36 185.42 0)
+			(uuid "28cb5bbc-59b2-5715-b1ed-7e436590bcba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WAKE_GATE" passive
+			(at 213.36 195.58 0)
+			(uuid "3ae5fa65-5b36-5763-8dcc-80d9e2ed794c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VKEY" passive
+			(at 213.36 208.28 0)
+			(uuid "50bc5203-11e0-5d58-b78d-10d9184462fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WAKE" passive
+			(at 213.36 218.44 0)
+			(uuid "ed1048e6-847f-5d9a-8389-2283e2cd8f6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "line-module"
+				(path "/593a29d0-76d7-5055-945c-e805da7edac4"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 281.94 50.8)
+		(size 78.74 180.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 235 250 238 1)
+		)
+		(uuid "ceb6a068-b38e-55a2-9d52-66ce33f9ee19")
+		(property "Sheetname" "5. Controller and host pins"
+			(at 281.94 49.53 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "controller.kicad_sch"
+			(at 281.94 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LINE_SNS" passive
+			(at 281.94 76.2 180)
+			(uuid "da1e683f-9fcf-5f0d-b83a-e6439417839a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VSYS_SNS" passive
+			(at 281.94 86.36 180)
+			(uuid "2b3dd416-32bf-5792-ae55-b2de281e0feb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RX" passive
+			(at 281.94 165.1 180)
+			(uuid "e8a8b3e2-ed61-5c29-b1fa-8278362b1da8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TX" passive
+			(at 281.94 175.26 180)
+			(uuid "7fe28377-bed2-5e8a-ac5d-08cc54dde744")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "WAKE_SNS" passive
+			(at 281.94 185.42 180)
+			(uuid "ff19e7f8-ebb1-5474-ab02-f57cf31945f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "WAKE_GATE" passive
+			(at 281.94 195.58 180)
+			(uuid "f841d70e-fc07-58ae-9bf7-e0d274f40374")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VKEY" passive
+			(at 281.94 208.28 180)
+			(uuid "0d4187c4-45c0-5f4a-ae37-9591f00cd983")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "WAKE" passive
+			(at 281.94 218.44 180)
+			(uuid "a7985504-4cdb-5766-9fb4-c97d6fe8e683")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "line-module"
+				(path "/593a29d0-76d7-5055-945c-e805da7edac4"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "Wall jack and phone jack pins,\npolarity jumpers, surge clamp,\nand the filter between them"
+		(exclude_from_sim no)
+		(at 30.48 101.6 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "700ae9be-600c-5721-a7eb-16a75fe4f219")
+	)
+	(text "Two supplies: one for a quiet\nline, one for a call"
+		(exclude_from_sim no)
+		(at 165.1 91.44 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "43106717-bfb5-572f-8399-22e972221b3f")
+	)
+	(text "Lets data on and off the line.\nLets a key wake the super-slic."
+		(exclude_from_sim no)
+		(at 147.32 190.5 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "64d72d76-92e7-5df3-9b68-d01d6e1adc79")
+	)
+	(text "Turns tones into bytes and back,\nand reports line voltage, supply\nvoltage and key presses.\n\nHost pins: 3.3 V, ground, serial,\nREADY, WAKE, VKEY"
+		(exclude_from_sim no)
+		(at 304.8 114.3 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "63dc5621-8240-5606-a36c-0edaef68a8cc")
+	)
+	(text "Reference design: a phone-line module"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+				(color 90 110 150 1)
+			)
+			(justify left top)
+		)
+		(uuid "b7c4ab35-7d33-5aff-b377-9aa1d57655e7")
+	)
+	(text "It sits between the wall and a phone. It gives a display 3.3 V and a serial port, both from the phone line, and leaves the phone working."
+		(exclude_from_sim no)
+		(at 25.4 31.75 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "35dacb2a-acf7-5537-b83c-c921bed71186")
+	)
+	(text "In a call it takes 4.2 V in series with the phone. On a quiet line it draws at most 3.6 mA. Asleep it draws about 1 uA. While the lamp is lit it draws about 45 uA."
+		(exclude_from_sim no)
+		(at 25.4 243.84 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "760ef6c3-d9d8-5089-9559-8efda8f0f542")
+	)
+	(text "Not isolated: the module's ground is the ring wire. Anything wired to it must not touch earth ground or a computer."
+		(exclude_from_sim no)
+		(at 25.4 251.46 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+				(color 170 60 40 1)
+			)
+			(justify left top)
+		)
+		(uuid "27d083af-84c4-536b-9e4b-0ad05b1e1b8e")
+	)
+	(wire
+		(pts
+			(xy 91.44 63.5)
+			(xy 121.92 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d288cbdc-d76a-5cec-b183-27a907a73360")
+	)
+	(wire
+		(pts
+			(xy 91.44 76.2)
+			(xy 111.76 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97730f77-6919-5db4-8799-f0ac675610b5")
+	)
+	(wire
+		(pts
+			(xy 91.44 88.9)
+			(xy 142.24 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0428d55f-6b50-5d8c-b76c-49d9af28736d")
+	)
+	(wire
+		(pts
+			(xy 111.76 76.2)
+			(xy 111.76 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a785f5e3-6cb7-5709-bf43-cf1459081f2c")
+	)
+	(wire
+		(pts
+			(xy 111.76 76.2)
+			(xy 142.24 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79f15c81-424a-5c22-907a-4ff73923815a")
+	)
+	(wire
+		(pts
+			(xy 111.76 170.18)
+			(xy 142.24 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8548aff4-c494-5532-8549-8d7ffe0b1b9c")
+	)
+	(wire
+		(pts
+			(xy 121.92 63.5)
+			(xy 121.92 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79f41b5d-1a8d-52d7-a2b0-c384e2baba31")
+	)
+	(wire
+		(pts
+			(xy 121.92 63.5)
+			(xy 142.24 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd09dcc9-d0ee-5444-a0ba-f40d42276f65")
+	)
+	(wire
+		(pts
+			(xy 121.92 157.48)
+			(xy 142.24 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acb2e62d-08f6-5a0f-95e5-fa63d6e47db6")
+	)
+	(wire
+		(pts
+			(xy 213.36 63.5)
+			(xy 236.22 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3460c1d6-d28b-5a3d-888f-de70c5b600f3")
+	)
+	(wire
+		(pts
+			(xy 213.36 76.2)
+			(xy 281.94 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d702aec0-2d7d-506a-937a-b6a6b74d19a8")
+	)
+	(wire
+		(pts
+			(xy 213.36 86.36)
+			(xy 281.94 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35387cfe-eb0c-57d9-824b-09829afcf1a0")
+	)
+	(wire
+		(pts
+			(xy 213.36 154.94)
+			(xy 236.22 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cec56cf6-43d1-540b-ad8d-b884ef897f9e")
+	)
+	(wire
+		(pts
+			(xy 213.36 165.1)
+			(xy 281.94 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "525fad3f-0b57-5c58-b3bb-3edc5257c943")
+	)
+	(wire
+		(pts
+			(xy 213.36 175.26)
+			(xy 281.94 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05059826-a0e4-5099-84b0-010b6ce23384")
+	)
+	(wire
+		(pts
+			(xy 213.36 185.42)
+			(xy 281.94 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c0bfcc4-14d9-5a48-b2e2-f8cf26fe7a17")
+	)
+	(wire
+		(pts
+			(xy 213.36 195.58)
+			(xy 281.94 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7f2065a-a8d9-540d-b8f7-79d4802805d6")
+	)
+	(wire
+		(pts
+			(xy 213.36 208.28)
+			(xy 281.94 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58d3aee9-d88e-5d3b-97f6-dbfdcd867c75")
+	)
+	(wire
+		(pts
+			(xy 213.36 218.44)
+			(xy 281.94 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf851aec-84dc-588e-b9bb-e30968c373ea")
+	)
+	(wire
+		(pts
+			(xy 236.22 63.5)
+			(xy 236.22 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9c0dd47-4e01-5ee5-91e2-3a3edf2a217f")
+	)
+	(junction
+		(at 121.92 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "feaa3a03-ffec-5c15-9058-a78f23826f92")
+	)
+	(junction
+		(at 111.76 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "218eb190-e995-5799-afef-e3a9e250fd6d")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
