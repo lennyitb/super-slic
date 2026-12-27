@@ -53,7 +53,7 @@ reference are simple behavioral models, and the controller is replaced by a plai
 
 | | Result |
 |---|---|
-| Load it can carry | 15 mA in a call or on a quiet line, 5 mA through a 2 s ring |
+| Total 3.3 V load, its own controller included (5 to 8 mA, an estimate) | 15 mA in a call or on a quiet line, 5 mA through a 2 s ring |
 | Noise added to a call, 300 to 3,400 Hz | 28 uV with 40 mA pulses at 500 Hz, 14 uV at 20 Hz (the super-slic's own noise is about 46 uV) |
 | Noise added to a call, 100 to 7,000 Hz | 165 uV with 40 mA pulses at 20 Hz |
 | Voice level at the phone | 0.6 dB lower at 1 kHz, 1.3 dB at 5 kHz, 2.4 dB at 7 kHz |
