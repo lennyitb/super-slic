@@ -69,6 +69,9 @@ There are two boards with the same circuit and the same 14 pins in the same orde
 | Schematic | [PDF](hardware/single-sided/super-slic-single-sided-schematic.pdf) | [PDF](hardware/double-sided/super-slic-double-sided-schematic.pdf) |
 | Panel | none | [panel of three](hardware/double-sided/panel) |
 
+The double-sided board also comes in a [6-layer version](hardware/double-sided-6-layer) with the same parts, size and pins. Its two
+unbroken ground layers are there to keep noise out of the sound. It costs more to make.
+
 ## Files
 
 Each board's folder is a complete KiCad 10 project with its own README, schematic and assembly PDFs, and order files in

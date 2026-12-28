@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "super-slic-double-sided-6-layer")(type "KiCad")(uri "${KIPRJMOD}/super-slic-double-sided-6-layer.pretty")(options "")(descr "Footprints for the double-sided super-slic"))
+)
